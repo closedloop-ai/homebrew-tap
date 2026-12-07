@@ -1,6 +1,6 @@
 cask "closedloop-desktop" do
-  version "0.17.1183"
-  sha256 "d1a306ec030782af9bb4574b3e2f80625a29a35d4c415c5eda74c4475b1997d4"
+  version "0.17.1206"
+  sha256 "955e5d89d9aec41286b21636e109ff06ad5d2226971ce14811a63a7be04bd528"
 
   url "https://github.com/closedloop-ai/closedloop-ai/releases/download/desktop-v#{version}/Closedloop-#{version}-universal.dmg"
   name "Closedloop"
